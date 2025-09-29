@@ -1,0 +1,7 @@
+echo "Digite as palavras separadas por espaço:"
+read -r palavras
+
+palavras_ordenadas=$(echo "$palavras" | tr ' ' '\n' | sort | tr '\n' ' ')
+
+echo "Palavras ordenadas:"
+echo "$palavras_ordenadas"
