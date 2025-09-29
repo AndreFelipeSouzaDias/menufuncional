@@ -1,0 +1,26 @@
+echo "1 – Exibir o status da utilização das partições do sistema"
+echo "2 – Exibir a relação de usuários logados"
+echo "3 – Exibir a data e hora do sistema"
+echo "4 – Sair"
+read -p  "escolha alguma opção valida: " opcao
+
+case $opcao in
+ 1)
+  echo "exibindo status das partições do sistema:"
+  df -kh
+  ;;
+ 2)
+  echo "exibindo relação de usuarios logados:"
+  who
+  ;;
+ 3)
+ echo "exibindo data e hora:"
+ date
+  ;;
+ 4)
+  echo "saindo"
+  exit
+  ;;
+ *) echo "opçao invalida";;
+esac
+
